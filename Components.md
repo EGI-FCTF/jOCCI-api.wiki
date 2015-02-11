@@ -7,10 +7,10 @@ Package contains:
   Class provides a communication interface composed of 5 methods:
 
   * `list` - retrieves entities' locations from remote server
-  * `describe` - retrieves description of entity from remote server
+  * `describe` - retrieves descriptions of entities from remote server
   * `create` - creates a new entity on remote server
-  * `delete` - delete an entity instance from remote server
-  * `trigger` - triggers an action on entity on remote server
+  * `delete` - deletes an entity instance or instances from remote server
+  * `trigger` - triggers an action on entities on remote server
   
   Additionally methods `connect` and `refresh` has to be implemented as well to establish a connection and updating OCCI model if needed.
 
