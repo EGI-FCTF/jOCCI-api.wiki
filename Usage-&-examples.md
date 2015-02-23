@@ -62,5 +62,5 @@ wasSuccessful = client.delete(URI.create("https://remote.server.net/storage/123"
 Model model = client.getModel();
 EntityBuilder entityBuilder = new EntityBuilder(model);
 ActionInstance actionInstance = entityBuilder.getActionInstance("start");
-boolean wasSuccessful = client.trigger(URI.create("https://remote.server.net/compute/456"), ai);
+boolean wasSuccessful = client.trigger(URI.create("https://remote.server.net/compute/456"), actionInstance);
 ```
