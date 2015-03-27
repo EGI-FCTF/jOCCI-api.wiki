@@ -23,7 +23,7 @@ Client client = new HTTPClient(URI.create("https://remote.server.net"), auth);
 ###Making requests
 Client can communicate with remote server via five methods: `list`, `describe`, `create`, `delete` and `trigger`.
 
-**`list`** retrieves a list of locations of specified entity or locations of all entities when called without an argument. Entities can be specified by their term (is specific enough) or by their whole identifier (term+scheme e.g. `http://schemas.ogf.org/occi/infrastructure#compute`).
+**`list`** retrieves a list of locations of specified entity or locations of all entities when called without an argument. Entities can be specified by their term (if specific enough) or by their whole identifier (term+scheme e.g. `http://schemas.ogf.org/occi/infrastructure#compute`).
 ```java
 List<URI> list = client.list();
 ...
