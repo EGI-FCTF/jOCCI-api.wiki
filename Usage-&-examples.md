@@ -32,7 +32,7 @@ list = client.list("compute");
 list = client.list(URI.create("http://schemas.ogf.org/occi/infrastructure#network"));
 ```
 
-**`describe`** retrieves a descriptions of specified entities from remote server. Entities can be specified by their term (is specific enough), by their whole identifier (term+scheme e.g. `http://schemas.ogf.org/occi/infrastructure#compute`) or by their location on remote server (this selects one specific entity). The method's return value is list of fully populated `Entity` instances (from [`jOCCI-core`](https://github.com/Misenko/jOCCI-core)) carrying all the information obtained from the remote server.
+**`describe`** retrieves a descriptions of specified entities from remote server. Entities can be specified by their term (if specific enough), by their whole identifier (term+scheme e.g. `http://schemas.ogf.org/occi/infrastructure#compute`) or by their location on remote server (this selects one specific entity). The method's return value is list of fully populated `Entity` instances (from [`jOCCI-core`](https://github.com/Misenko/jOCCI-core)) carrying all the information obtained from the remote server.
 ```java
 List<Entity> entityList = client.describe("compute");
 ...
@@ -50,14 +50,14 @@ resource.addAttribute(Compute.MEMORY_ATTRIBUTE_NAME, "2048");
 URI location = client.create(resource);
 ```
 
-**`delete`** deletes an entity instance or instances from remote server. Entities can be specified by their term (is specific enough), by their whole identifier (term+scheme e.g. `http://schemas.ogf.org/occi/infrastructure#compute`) or by their location on remote server (this selects one specific entity). The return value of the method call is a boolean value representing a success of deletion.
+**`delete`** deletes an entity instance or instances from remote server. Entities can be specified by their term (if specific enough), by their whole identifier (term+scheme e.g. `http://schemas.ogf.org/occi/infrastructure#compute`) or by their location on remote server (this selects one specific entity). The return value of the method call is a boolean value representing a success of deletion.
 ```java
 boolean wasSuccessful = client.delete("compute");
 ...
 wasSuccessful = client.delete(URI.create("https://remote.server.net/storage/123"));
 ```
 
-**`trigger`** triggers an action on entities on remote server. An `ActionInstance` instance has to be passed to the `trigger` method call which represents the action that will be triggered on the entities. `EntityBuilder` class can be used to ease the process of action creation. Entities can be specified by their term (is specific enough), by their whole identifier (term+scheme e.g. `http://schemas.ogf.org/occi/infrastructure#compute`) or by their location on remote server (this selects one specific entity). The return value of the method call is a boolean value representing a success of triggering an action.
+**`trigger`** triggers an action on entities on remote server. An `ActionInstance` instance has to be passed to the `trigger` method call which represents the action that will be triggered on the entities. `EntityBuilder` class can be used to ease the process of action creation. Entities can be specified by their term (if specific enough), by their whole identifier (term+scheme e.g. `http://schemas.ogf.org/occi/infrastructure#compute`) or by their location on remote server (this selects one specific entity). The return value of the method call is a boolean value representing a success of triggering an action.
 ```java
 Model model = client.getModel();
 EntityBuilder entityBuilder = new EntityBuilder(model);
