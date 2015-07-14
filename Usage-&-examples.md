@@ -43,11 +43,12 @@ entityList = client.describe(URI.create("https://remote.server.net/storage/123")
 ```java
 Model model = client.getModel();
 EntityBuilder entityBuilder = new EntityBuilder(model);
-Resource resource = entityBuilder.getResource("compute");
-resource.addMixin(model.findMixin("debian7", "os_tpl"));
-resource.addMixin(model.findMixin("small", "resource_tpl"));
-resource.addAttribute(Compute.MEMORY_ATTRIBUTE_NAME, "2048");
-URI location = client.create(resource);
+Compute compute = entityBuilder.getCompute();
+compute.addMixin(model.findMixin("debian7", "os_tpl"));
+compute.addMixin(model.findMixin("small", "resource_tpl"));
+compute.setMemory(1024);
+compute.setCores(4);
+URI location = client.create(compute);
 ```
 
 **`delete`** deletes an entity instance or instances from remote server. Entities can be specified by their term (if specific enough), by their whole identifier (term+scheme e.g. `http://schemas.ogf.org/occi/infrastructure#compute`) or by their location on remote server (this selects one specific entity). The return value of the method call is a boolean value representing a success of deletion.
