@@ -13,7 +13,7 @@ Client client = new HTTPClient(URI.create("https://remote.server.net"), new Basi
 ```
 
 ###Using authentication methods
-`HTTPClient` accepts as authentication method any instance of subclass of `HTTPAuthentication` class. As described in [Components](https://github.com/Misenko/jOCCI-api/wiki/Components) section, there are four authentication methods already prepared: `BasicAuthentication`, `DigestAuthentication`, `X509Authentication` and `KeystoneAuthentication`. Any `HTTPAuthentication` implementation allows to load custom CAs either from file or directory and use them during connection initialization.
+`HTTPClient` accepts as authentication method any instance of subclass of `HTTPAuthentication` class. As described in [Components](https://github.com/Misenko/jOCCI-api/wiki/Components) section, there are four authentication methods already prepared: `BasicAuthentication`, `DigestAuthentication`, `X509Authentication`, `VOMSAuthentication` and `KeystoneAuthentication`. Any `HTTPAuthentication` implementation allows to load custom CAs either from file or directory and use them during connection initialization.
 ```java
 HTTPAuthentication auth = new X509Authentication("/path/to/certificate.pem", "password");
 auth.setCAPath("/etc/grid-security/certificates/"); //path to CA directory
