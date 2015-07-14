@@ -36,5 +36,6 @@ Package contains HTTP authentication methods:
 
 * **class `NoAuthentication`** - a dummy class representing no authentication method
 * **classes `BasicAuthentication` and `DigestAuthentication`** - for BASIC and DIGEST authentication methods
-* **class `X509Authentication`** - for authentication via X509 and VOMS certificates
+* **class `X509Authentication`** - for authentication via X509 certificates
+* **class `VOMSAuthentication`** - for authentication via VOMS certificates
 * **class `KeystoneAuthentication`** - for authentication against OpenStack's [Keystone Identity Service](https://wiki.openstack.org/wiki/Keystone)
