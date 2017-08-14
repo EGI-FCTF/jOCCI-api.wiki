@@ -46,7 +46,7 @@ EntityBuilder entityBuilder = new EntityBuilder(model);
 Compute compute = entityBuilder.getCompute();
 compute.addMixin(model.findMixin("debian7", "os_tpl"));
 compute.addMixin(model.findMixin("small", "resource_tpl"));
-compute.setMemory(1024);
+compute.setMemory(2); // in GB
 compute.setCores(4);
 URI location = client.create(compute);
 ```
